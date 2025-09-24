@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PalettePeek</title>
+  </head>
+  <body>
+    <div id="app">
+      <a href="#" id="return">&#129129;</a>
+      <div id="header">
+        <div id="header-left">
+          <h3>PalettePeek</h3>
+        </div>
+        <div id="header-right">
+          <button class="btn">Default</button>
+          <button class="btn-outlined">Outlined</button>
+          <button class="btn" disabled>Disabled</button>
+        </div>
+      </div>
+      <div id="main">
+        <div id="intro">
+          <h2>What is PalettePeek?</h2>
+          <p>
+            <strong>PalettePeek</strong> is a simple tool that can help you explore and preview
+            color palettes in a real UI environment. PalettePeek lets
+            you see how your colors look on buttons, cards and forms - before writing a single line of code.
+          </p>
+        </div>
+        <form id="search-container">
+          <input id="search-value">
+          <button id="search-button" type="submit">Search</button>
+        </form>
+        <div id="palettes-container">
+        </div>
+        <div id="loading-bar-container">
+          <div id="loading-bar"></div>
+        </div>
+        <div id="user-data-container">
+          <form id="user-data-form">
+            <div class="input-group">
+              <label>First Name</label>
+              <input name="first-name" required>
+            </div>
+            <div class="input-group">
+              <label>Last Name</label>
+              <input name="last-name" required>
+            </div>
+            <div class="input-group">
+              <label>Email Address</label>
+              <input name="email" required>
+            </div>
+            <div class="input-group">
+              <label>Age</label>
+              <input type="number" name="age" min="1" max="128" required>
+            </div>
+            <div class="input-group">
+              <label>Gender</label>
+              <select name="gender" required>
+                <option value="" disabled selected></option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="submit-container">
+              <input type="submit" value="Submit">
+            </div>
+          </form>
+          <div id="user-data-card">
+            <div>
+              <div id="user-data-card-header">
+                <svg id="pfp" class="skeleton-placeholder"><use href="./pfp.svg#pfp"></use></svg>
+                <div class="skeleton-placeholder" id="name-display"><span id="first-name-display"></span> <span id="last-name-display"></span></div>
+              </div>
+              <p class="skeleton-placeholder">E-mail: <span id="email-display"></span></p>
+              <p class="skeleton-placeholder">Age: <span id="age-display"></span></p>
+              <p class="skeleton-placeholder">Gender: <span id="gender-display"></span></p>
+              <div id="reset-container"  class="skeleton-placeholder" ><button class="btn">Reset</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
